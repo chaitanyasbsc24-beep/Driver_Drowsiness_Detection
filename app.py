@@ -195,6 +195,5 @@ update_status()
 st.divider()
 
 st.caption(
-    "Educational project only. Not a certified automotive "
-    "safety system."
+   "...."
 )
